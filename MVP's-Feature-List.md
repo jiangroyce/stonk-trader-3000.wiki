@@ -1,7 +1,7 @@
 # 1. Stocks
-* Logged-in users can view stock chart and details
-# 2. Search
-* Logged-in users can screen and search for stocks
+* Logged-in users can search for stocks and view stock chart and details
+# 2. Stock Screener
+* Logged-in users can screen for stocks based on a few built in screeners or custom criteria
 # 3. Watchlists
 * All users can read default watchlists
 * Logged-in users can Create, View, Edit (Add/remove stocks into), Delete their personal watchlists
