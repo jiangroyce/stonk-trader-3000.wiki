@@ -1,1 +1,1 @@
-![Stonk-Trader-3000 Diagram](https://github.com/jiangroyce/stock-trader-3000/assets/145378433/0c971508-9074-47a8-b020-2b673158b7f3)
+![Stonk-Trader-3000 Diagram (1)](https://github.com/jiangroyce/stock-trader-3000/assets/145378433/2b080e04-9231-4e5d-a517-456467cc9a8a)
