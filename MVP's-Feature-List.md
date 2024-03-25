@@ -8,4 +8,4 @@
 # 4. Portfolio
 * Logged-in users can view, edit (trade stocks) their portfolios
 # 5. Orders
-* Logged-in users can place trades, view order history, and cancel/edit unfilled orders
+* Logged-in users can place trades and view order history
