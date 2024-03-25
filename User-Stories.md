@@ -35,6 +35,8 @@
   * On any page in the navigation bar:
     * I can see the search bar and typing in the search bar will show a list of stocks that match my search criteria as a dropdown under the search bar
     * Clicking on the stock will redirect me to the `/stocks/:ticker` Stock Details Page
-
+# Stock Screener
+## Built in Screeners
+* As a logged-in user
 
 
