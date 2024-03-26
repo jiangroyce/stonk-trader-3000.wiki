@@ -110,3 +110,25 @@
 * As a logged-in user I want to be able to view my past trades:
   * In the profile dropdown there will be a "History" button, when clicked redirects you to the `/orders` page
   * On the `/orders` page will be able to see the details of all past orders sorted by date
+# Strategies
+## Viewing Strategies
+* As a logged-in user I want to be able to view my investment strategies:
+  * On any page in the navigation bar there will be a "Investment Planning" button, when clicked redirects you to the `/strategies` page
+  * The page will show all the user's strategies as well as a chart for current and projected growth
+## Creating Strategies
+* As a logged-in user I want to be able to create an investment strategy:
+  * On the `/strategies` page, there will be a create new strategy button
+  * On click, there will be a modal that will guide the user through creating a new strategy, with inputs such as growth focus or income focus, target time horizon, budget and recurring investment frequency
+  * After creating, user will see the new strategy on the `/strategies` page
+## Editing Strategies
+* As a logged-in user I want to be able to edit an investment strategy:
+  * On the `/strategies` page, there will be a menu button next to each strategy, on click a dropdown will show an edit button
+    * On click, the modal will pop up and guide the user through editing the strategy
+    * On submit, the modal will close and the user will see the updated strategy in the `/strategies` page
+  * There will also be a pause button, on click will pause the recurring investments
+  * If the strategy is paused, there will be a resume button that will resume the recurring investments
+## Deleting Strategies
+* As a logged-in user I want to be able to delete an investment strategy:
+  * On the `/strategies` page, there will be a menu button next to each strategy, on click a dropdown will show a delete button
+  * On click the user will be warned that deleting the strategy will stop all future recurring investments in this strategy
+  * On confirmation, the modal will close and the user will not see the strategy on the page anymore
