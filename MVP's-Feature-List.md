@@ -1,5 +1,6 @@
 # 1. Portfolio and Orders
 * Logged-in users can view, edit (by placing orders) their portfolios
+* Logged-in users can view their past orders
 # 2. Watchlists
 * All users can read default watchlists
 * Logged-in users can Create, View, Edit (Add/remove stocks into), Delete their personal watchlists
